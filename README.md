@@ -9,7 +9,7 @@ Télémétrie de votre vaisseau Star Citizen dans une fenêtre à côté du jeu 
 ## Installer
 
 1. Téléchargez **[SC-Vecteur-Setup.exe](https://github.com/WysimW/sc-telemetry-releases/releases/latest/download/SC-Vecteur-Setup.exe)**
-   (version 1.0.4, Windows 10 ou 11, 64 bits).
+   (version 1.0.5, Windows 10 ou 11, 64 bits).
 2. Lancez-le. L'installeur n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », cliquez sur
    **Informations complémentaires**, puis **Exécuter quand même**.
 3. Lisez la page d'information, choisissez le dossier (pas besoin de droits administrateur), terminez.
